@@ -1,29 +1,27 @@
-## Mudita Notes
+## Muditā — Sympathetic Joy
 
-From October 25, 2026
+**Portsmouth Buddhist Center · Sunday, October 25, 2026**
+**Talk led by Viriyalila**
 
-Veraleela (sp?) Led
+## The four brahmavihāras
 
-Mudita Bhavana is symphathetic joy
+Muditā-bhāvanā is the cultivation of sympathetic, appreciative, or empathetic joy: learning to take delight in another person's happiness and good qualities.
 
-## Brahma Viharas (sp?) recap
+The **brahmavihāras** (the four sublime abidings) can be imagined as a tree, with loving-kindness at its root:
 
-Bhama Viharas is like a tree
+1. **Mettā — loving-kindness.** The foundation: friendliness and goodwill toward oneself and others.
+2. **Karuṇā — compassion.** Mettā responding to suffering.
+3. **Muditā — sympathetic joy.** Mettā responding to another person's happiness, virtue, or good fortune.
+4. **Upekkhā — equanimity.** Steadiness and balance in the face of life's changing circumstances.
 
-She learned from Ratna Vadna (sp?) who led retreats
+The word "Muditā" can be difficult to translate.  Offten "sympathetic joy" is used but that hint to a feeling of sadness.  "Empathetic joy" is also a good name.
 
-Root: Metta (Loving Kindness)
-├── karuna (Compassion, where Metta meets suffering)
-├── mudita (where metta meets someones good joy and good fortune)
-└── upeka (Equanamity)
+## Related Pāli words and teachings
 
- 
-## Mudita
+- **Pāmojja:** delight or gladness.
+- **Anumodanā:** appreciation or rejoicing in the goodness or merits of others.
+- **Rejoicing in merit:** deliberately recognizing and celebrating wholesome actions and qualities in ourselves and others. This is related to, but more specific than, simply enjoying another person's good luck. The example in the talk was someone *winning the lottery*.
 
-Mudita is difficult to translate - often "sympathetic joy" but that conjures a feeling of sadness.  "Empathetic joy" is also a good name
-
-Pamaja (sp?)
-Ammatonna
 
 
 Two books:
