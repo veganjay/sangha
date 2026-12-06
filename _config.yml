@@ -2,7 +2,21 @@ title: Sangha Notes — Meditation & Dharma Lessons
 description: Notes from meditation dharma lessons and workshops
 theme: just-the-docs
 
-url: https://YOUR-USERNAME.github.io
+# Update this to match your actual GitHub Pages URL
+# For a project site (repo-name.github.io):
+url: https://veganjay.github.io/sangha
+# For a user site (username.github.io):
+# url: https://veganjay.github.io
+
+color_scheme: dark
+
+# Favicon (place favicon.ico in /assets/images/)
+favicon_ico: "/assets/images/favicon.ico"
+
+# Callouts styling
+callouts:
+  warning: title: "Teaching" color: orange
+  important: title: "Key Practice" color: yellow
 
 aux_links:
-  Repository: https://github.com/YOUR-USERNAME/sangha
+  Repository: https://github.com/veganjay/sangha
