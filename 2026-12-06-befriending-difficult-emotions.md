@@ -3,10 +3,8 @@ title: Befriending Difficult Emotions, A Day Retreat with Bodhipaksa
 date: 2026-12-06
 tags:
   - difficult emotions
-  - befriending
   - mindfulness
   - bodhipaksa
-  - retreat
 ---
 
 # Befriending Difficult Emotions
@@ -24,7 +22,7 @@ tags:
 - If we soften our attention, the discomfort becomes more bearable.
 
 ### Breath and Anxiety
-- **Difference between breathing and breath**: Note the distinction.
+- **Difference between breathing and breath**
 - **See anxiety as an object**: Observe it rather than being consumed by it.
 
 ### Physical Pain and Grief
@@ -46,34 +44,23 @@ tags:
 ## Reflections on Suffering and Impermanence
 
 - There is quite a lot of suffering: old age, sickness, death, being separated from what we want.
-- Sometimes we may think "the universe is out to get you".
-- **What is the difference between self-reflection and rumination?** Healthy reflection is non-judgemental.
-- **Recognize the impermanence of feelings**: "No feeling is final"
+- Sometimes we may think "the universe is out to get you", which is untrue.
 - Fear feels so permanent when it's happening, but it isn't.
-
-## Past Conditioning
-
+- Recognize that the thought "this is going to go on forever" is not true.
+- Say to the fearful part, "Thanks for trying to protect me."
 - Our past conditions us a lot. For example, being ignored can feel life-threatening.
+- Realize the insubstantiability of feelings: Feelings are sensations. Sensations are firing of nerve endings.
+- Meet everything with kindness.
 
 ## Mara and Self-Identification
 
 ### Mara
-- **Mara is the murder of our spiritual practice.**
+- **Mara is the murderer of our spiritual practice.**
 - When Mara takes over, Bodhipaksa likes to say: **"Well done, Mara! You really got me there"**
-
-### Waking with Anxiety
-- Wake up with anxiety, tingling. There is no shame in being fooled by Mara.
-
-### Key Teachings
-- **Meet everything with kindness.**
-- **Realize the insubstantiability of feelings**: Feelings are sensations. Sensations are firing of nerve endings.
-- **In the moment we are present with the fear, we realize we are not the fear.** We realize we are the awareness.
-- **Recognize that the thought "this is going to go on forever" is not true.**
-- **Fear feels so permanent when it's happening, but it isn't.**
-- **Say to the fearful part, "Thanks for trying to protect me."**
+- There is no shame in being fooled by Mara.
 
 ### Tara Brach's Teaching
-> "After all your years of teaching mindfulness and compassion, what's the most important thing you want me to remember when fear and anxiety take over?"
+> **Question**: "After all your years of teaching mindfulness and compassion, what's the most important thing you want me to remember when fear and anxiety take over?"
 > 
 > **Tara's answer**: Just say '"When fear or anxiety take over, the most important thing to say is 'It's just like this right now"'
 > 
