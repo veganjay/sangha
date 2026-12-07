@@ -1,12 +1,34 @@
-title: Sangha Notes — Meditation & Dharma Lessons
-description: Notes from meditation dharma lessons and workshops
+title: Sangha Notes
+description: A personal collection of meditation, Dharma lessons, and retreat reflections.
 theme: just-the-docs
-
-url: https://veganjay.github.io/sangha
-
-color_scheme: dark
-
-favicon_ico: "/assets/images/favicon.ico"
-
+url: https://veganjay.github.io
+baseurl: /sangha
+color_scheme: sangha
+search_enabled: true
+nav_enabled: true
+favicon_ico: /assets/images/favicon.svg
 aux_links:
   Repository: https://github.com/veganjay/sangha
+callouts:
+  teaching:
+    title: Teaching
+    color: green
+  practice:
+    title: Practice
+    color: yellow
+  important:
+    title: Important
+    color: yellow
+  warning:
+    title: Warning
+    color: red
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
+  - mise.toml

@@ -1,90 +1,49 @@
-# Sangha Notes - Meditation & Dharma Lessons
+# Sangha Notes
 
-A personal site for storing meditation dharma lessons and workshops, built with Jekyll and the Just the Docs theme, published on GitHub Pages.
+A personal collection of meditation and Dharma notes, built with Jekyll and Just the Docs.
 
-## Live Site
-https://veganjay.github.io/sangha/
+Live site: https://veganjay.github.io/sangha/
 
-## Purpose
-This repository contains markdown notes from meditation dharma lessons and workshops. Each note is organized by:
-- **Date** — using Jekyll's date-based posting (`YYYY-MM-DD-title.md`)
-- **Topics/Tags** — each note can have one or more tags, which generate archive pages (e.g., `/tags/difficult-emotions/`)
+## Adding a note
 
-## Notes Structure
-Notes follow this pattern:
+Create a Markdown file in the repository root, for example `2026-12-06-example.md`:
 
-```markdown
----
-title: Note Title
-date: YYYY-MM-DD
-tags:
-  - tag1
-  - tag2
----
-```
-
-**Existing notes:**
-- `2026-12-06-befriending-difficult-emotions.md` — Befriending Difficult Emotions (day retreat with Bodhipaksa)
-- `2026-10-25-mudita.md` — Muditā — Sympathetic Joy (Portsmouth Buddhist Center, Oct 25, 2026)
-
-Tags create automatic archive pages. For example, `/tags/mudita/` shows all notes tagged with "mudita".
-
-## Adding New Notes
-Create a new markdown file in the repo root with YAML front matter:
-
-```markdown
+```yaml
 ---
 title: Your Note Title
-date: YYYY-MM-DD
+date: 2026-12-06
 tags:
-  - relevant
-  - tags
+  - mindfulness
 ---
 ```
 
-Then commit and push:
-```bash
-git add .
-git commit -m "Add note title"
-git push origin main
-```
+Write the note below the front matter. The default layout, navigation, and search are supplied automatically. Home appears first; other pages without `nav_order` are sorted by title. Tags are metadata only; automatic tag archives are not configured.
 
-GitHub Actions will automatically rebuild and deploy the site.
+## Local development
 
-## Local Development
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
 
-Preview at `localhost:4000`. The built site stores in `_site/`.
+Open http://localhost:4000/sangha/. To serve at the root instead, use `bundle exec jekyll serve --baseurl ""`.
 
-## GitHub Pages Deployment
-The site is configured to deploy from the `main` branch via GitHub Actions. Push to `main` and the site builds/publishes automatically at `https://veganjay.github.io/sangha/`.
+## Styling
 
-## Customization Already Applied
-- **Dark mode**: `color_scheme: dark` in `_config.yml`
-- **Callout styling**: `warning` and `important` callout styles configured
-- **Favicon placeholder**: `favicon_ico: "/assets/images/favicon.ico"` (add your own favicon.ico)
-- **Site title/description**: Customized for dharma notes
+- `_sass/color_schemes/sangha.scss`: dark sage palette.
+- `_sass/custom/custom.scss`: typography, navigation, quotations, welcome panel.
+- `assets/images/favicon.svg`: lotus icon.
 
-## Editing Notes
-Each note's YAML front matter controls:
-- `title` — display title (also used in heading)
-- `date` — controls ordering and display
-- `tags` — creates tag archive pages
-
-Use callouts to highlight key teachings:
+Use Just the Docs callouts in Markdown:
 
 ```markdown
-::: {.callout-warning}
-**Teaching:** We tend to tense up around discomfort.
-:::
+{: .teaching }
+A teaching to remember.
 
-::: {.callout-important}
-**Key Practice:** Offer warmth and support to yourself.
-:::
+{: .practice }
+A practice to revisit.
 ```
 
-## License
-MIT License — see [LICENSE](LICENSE) for details.
+GitHub Pages deployment is configured in `.github/workflows/`. The site uses Just the Docs 0.12.0.
+
+MIT License — see LICENSE.

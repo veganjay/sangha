@@ -1,0 +1,47 @@
+// Local refinements layered over Just the Docs.
+.main-content {
+  line-height: 1.8;
+  h1, h2, h3 {
+    font-family: Georgia, Cambria, "Times New Roman", serif;
+    font-weight: 500;
+    line-height: 1.25;
+  }
+  h2 { margin-top: 2.2rem; }
+  p, ul, ol { margin-bottom: 1.1rem; }
+  blockquote {
+    margin: 1.5rem 0;
+    padding: .75rem 1.25rem;
+    border-left: 3px solid #c8b079;
+    background: #29362e;
+    border-radius: 0 .4rem .4rem 0;
+    color: #e8e2cf;
+  }
+  blockquote > :last-child { margin-bottom: 0; }
+  a { text-underline-offset: .2em; }
+  hr { background-color: #394a40; }
+}
+.site-title {
+  font-family: Georgia, Cambria, serif;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+.nav-list .nav-list-item .nav-list-link.active {
+  background: #30463a;
+  box-shadow: inset 3px 0 #afd4b8;
+  color: #f0e9d8;
+}
+.sangha-welcome {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  margin: .5rem 0 2rem;
+  border: 1px solid #455b4b;
+  border-radius: .75rem;
+  background: linear-gradient(125deg, #2b4034, #222e27);
+  h1 { margin: .65rem 0; font-size: clamp(2rem, 5vw, 3rem); }
+  .sangha-intro { font-size: 1.15rem; color: #d7e2d7; margin: 0; }
+}
+.sangha-eyebrow {
+  color: #d4bf8d;
+  font-size: .78rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}

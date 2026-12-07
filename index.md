@@ -1,13 +1,19 @@
 ---
-title: Sangha Notes
+title: Home
+nav_order: 1
 ---
 
-## Meditation & Dharma Notes
+<div class="sangha-welcome" markdown="1">
+<span class="sangha-eyebrow">Meditation · Dharma · Reflection</span>
 
-A personal collection of notes from meditation dharma lessons and workshops.
+# Sangha Notes
 
-**Recent notes:**
-- [Befriending Difficult Emotions](/sangha/2026-12-06-befriending-difficult-emotions.html) (Dec 6, 2026)
-- [Muditā — Sympathetic Joy](/sangha/2026-10-25-mudita.html) (Oct 25, 2026)
+A personal collection of notes from meditation lessons, Dharma talks, workshops, and retreats.
+{: .sangha-intro }
+</div>
 
-Explore by topic using [tag pages](/sangha/tags/).
+## Exploring the notes
+
+Choose a teaching from the navigation on the left, or use the search bar to find a topic, practice, or phrase. On smaller screens, open the navigation menu at the top.
+
+These notes are a way to revisit teachings, deepen understanding, and bring the practice into everyday life.
