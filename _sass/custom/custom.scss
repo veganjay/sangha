@@ -73,3 +73,8 @@
   text-transform: uppercase;
   letter-spacing: .06em;
 }
+.sangha-note-link + .sangha-note-link {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+}
