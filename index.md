@@ -1,35 +1,42 @@
 ---
-title: Sangha Notes
+title: Home
 layout: home
 ---
+```
 
-This is a *bare-minimum* template to create a Jekyll site that uses the [Just the Docs] theme. You can easily set the created site to be published on [GitHub Pages] – the [README] file explains how to do that, along with other details.
+<!--- Updated home page for Sangha Notes site --->
 
-If [Jekyll] is installed on your computer, you can also build and preview the created site *locally*. This lets you test changes before committing them, and avoids waiting for GitHub Pages.[^1] And you will be able to deploy your local build to a different platform than GitHub Pages.
+<div class="home-header">
+  <h1 class="site-title">Sangha Notes</h1>
+  <p class="site-description">Meditation &amp; Dharma Lessons</p>
+</div>
 
-More specifically, the created site:
+<div class="home-content">
+  <p>Notes from meditation dharma lessons and workshops.</p>
 
-- uses a gem-based approach, i.e. uses a `Gemfile` and loads the `just-the-docs` gem
-- uses the [GitHub Pages / Actions workflow] to build and publish the site on GitHub Pages
+  <h2>Recent Notes</h2>
 
-Other than that, you're free to customize sites that you create with this template, however you like. You can easily change the versions of `just-the-docs` and Jekyll it uses, as well as adding further plugins.
+  <ul class="home-posts">
+    <li>
+      <h3><a href="/2026-12-06-befriending-difficult-emotions.html">Befriending Difficult Emotions</a></h3>
+      <p class="date">December 6, 2026</p>
+      <p>Befriending difficult emotions, a day retreat with Bodhipaksa</p>
+    </li>
 
-[Browse our documentation][Just the Docs] to learn more about how to use this theme.
+    <li>
+      <h3><a href="/2026-10-25-mudita.html">Muditā — Sympathetic Joy</a></h3>
+      <p class="date">October 25, 2026</p>
+      <p>Muditā-bhāvanā: cultivating appreciative joy</p>
+    </li>
+  </ul>
 
-To get started with creating a site, simply:
+  <div class="tags-label">Explore by topic</div>
 
-1. click "[use this template]" to create a GitHub repository
-2. go to Settings > Pages > Build and deployment > Source, and select GitHub Actions
-
-If you want to maintain your docs in the `docs` directory of an existing project repo, see [Hosting your docs from an existing project repo](https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md#hosting-your-docs-from-an-existing-project-repo) in the template README.
-
-----
-
-[^1]: [It can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll#creating-your-site).
-
-[Just the Docs]: https://just-the-docs.github.io/just-the-docs/
-[GitHub Pages]: https://docs.github.com/en/pages
-[README]: https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md
-[Jekyll]: https://jekyllrb.com
-[GitHub Pages / Actions workflow]: https://github.blog/changelog/2022-07-27-github-pages-custom-github-actions-workflows-beta/
-[use this template]: https://github.com/just-the-docs/just-the-docs-template/generate
+  <div class="tags-list">
+    <a href="/tags/difficult-emotions/" class="tag-button">difficult emotions</a>
+    <a href="/tags/mudita/" class="tag-button">mudita</a>
+    <a href="/tags/brahmavihara/" class="tag-button">brahmavihara</a>
+    <a href="/tags/sympathetic-joy/" class="tag-button">sympathetic joy</a>
+    <a href="/tags/befriending/" class="tag-button">befriending</a>
+  </div>
+</div>
