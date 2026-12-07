@@ -45,3 +45,31 @@
   letter-spacing: .12em;
   text-transform: uppercase;
 }
+
+// Keep the visible lotus and title together on every viewport.
+.sangha-site-icon { flex: 0 0 32px; width: 32px; height: 32px; margin-right: .55rem; }
+.site-title { min-width: 0; }
+.sangha-mobile-notes {
+  margin: 1.5rem 0 2rem;
+  @include mq(md) { display: none; }
+}
+.main-content .sangha-note-link {
+  display: block;
+  margin: .65rem 0;
+  padding: .85rem 1rem;
+  border: 1px solid #455b4b;
+  border-radius: .5rem;
+  background: #29362e;
+  color: #afd4b8;
+  text-decoration: none;
+  font-weight: 500;
+  &:hover, &:focus-visible { background: #30463a; text-decoration: underline; }
+}
+.sangha-note-date {
+  display: block;
+  color: #d4bf8d;
+  font-size: .75rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
