@@ -1,6 +1,7 @@
 ---
 title: Sangha Notes
 ---
+
 ## Meditation & Dharma Notes
 
 A personal collection of notes from meditation dharma lessons and workshops.
