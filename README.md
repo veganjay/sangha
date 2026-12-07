@@ -1,4 +1,4 @@
-# Sangha Notes — Meditation & Dharma Lessons
+# Sangha Notes - Meditation & Dharma Lessons
 
 A personal site for storing meditation dharma lessons and workshops, built with Jekyll and the Just the Docs theme, published on GitHub Pages.
 
